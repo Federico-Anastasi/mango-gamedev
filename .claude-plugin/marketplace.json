@@ -1,0 +1,15 @@
+{
+  "name": "mango-gamedev",
+  "owner": {
+    "name": "Federico Anastasi",
+    "url": "https://github.com/Federico-Anastasi"
+  },
+  "description": "Mango Gamedev: a method for making games with Claude Code and a human director.",
+  "plugins": [
+    {
+      "name": "mango-gamedev",
+      "source": "./",
+      "description": "A method for making games with Claude Code and a human director, with guides for the web and for Unreal Engine."
+    }
+  ]
+}

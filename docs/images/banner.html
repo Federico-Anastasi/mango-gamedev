@@ -1,0 +1,53 @@
+<!-- The README banner (docs/images/banner.png): rendered at 1600x560 by a screenshot of .card (transparent outside the card). -->
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: transparent; }
+  .card {
+    width: 1600px; height: 560px; box-sizing: border-box; border-radius: 28px; overflow: hidden; position: relative;
+    background: #151518; border: 1px solid #36363c; font-family: Inter, sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  }
+  .glow {
+    position: absolute; left: 50%; top: 40px; width: 1100px; height: 420px; transform: translateX(-50%);
+    background: radial-gradient(closest-side, rgba(44, 196, 180, 0.16), rgba(18, 122, 115, 0.05) 60%, rgba(21, 21, 24, 0) 100%);
+  }
+  .mark { position: relative; display: flex; align-items: center; gap: 22px; }
+  .mark svg { width: 172px; height: 172px; }
+  .name { font-family: Archivo, sans-serif; font-weight: 700; font-size: 118px; letter-spacing: -0.02em; line-height: 1; color: #eceae3; }
+  .name span { color: #3fd2c1; }
+  h1 { position: relative; margin: 44px 0 0; font-size: 46px; font-weight: 600; color: #eceae3; letter-spacing: -0.5px; }
+  p { position: relative; margin: 16px 0 0; font-size: 28px; line-height: 1.5; color: #a29f96; font-weight: 400; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="glow"></div>
+  <div class="mark">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="16 32 170 170">
+      <defs>
+        <linearGradient id="skin" x1="0.2" y1="0" x2="0.8" y2="1">
+          <stop offset="0" stop-color="#a6f4ec"/>
+          <stop offset="0.55" stop-color="#2cc4b4"/>
+          <stop offset="1" stop-color="#127a73"/>
+        </linearGradient>
+        <clipPath id="mango"><path d="M 96 52 C 142 40 182 78 176 126 C 171 166 134 190 94 184 C 66 180 44 172 24 150 C 34 150 42 144 44 132 C 46 92 62 60 96 52 Z"/></clipPath>
+      </defs>
+      <path d="M 96 52 C 142 40 182 78 176 126 C 171 166 134 190 94 184 C 66 180 44 172 24 150 C 34 150 42 144 44 132 C 46 92 62 60 96 52 Z" fill="url(#skin)"/>
+      <g fill="none" stroke="#f4f1e8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <!-- a game controller -->
+        <path d="M 70 104 C 70 96 76 92 84 92 L 134 92 C 142 92 148 96 148 104 L 154 140 C 156 152 144 156 138 148 L 128 134 L 90 134 L 80 148 C 74 156 62 152 64 140 Z"/>
+        <path d="M 88 106 L 88 120 M 81 113 L 95 113"/>
+        <circle cx="126" cy="108" r="3.5" fill="#f4f1e8"/><circle cx="134" cy="118" r="3.5" fill="#f4f1e8"/>
+      </g>
+    </svg>
+    <div class="name">mango <span>gamedev</span></div>
+  </div>
+  <h1>Make games with Claude, directed by you</h1>
+  <p>Design every thing once as data, build it by script, play it before you polish it.</p>
+</div>
+</body>
+</html>

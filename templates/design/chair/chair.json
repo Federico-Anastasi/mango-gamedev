@@ -1,0 +1,40 @@
+{
+  "about": "A wooden chair. Metres; x to the right, y up, z toward the front; the origin on the floor, under the middle of the seat. A number taken from reality names its source beside it; every other number is ours and is listed in arbitrary.",
+  "arbitrary": [
+    "seat.width",
+    "seat.depth",
+    "seat.thickness",
+    "back.height",
+    "back.tilt_deg",
+    "back.slats",
+    "legs.section",
+    "legs.splay_deg",
+    "table.knee_room"
+  ],
+  "job": "A place to sit at a table; it stands in the kitchen and slides under the table's edge.",
+  "seat": {
+    "width": 0.44,
+    "depth": 0.42,
+    "height": 0.45,
+    "thickness": 0.03,
+    "source": "seat height of real dining chairs, 43-47 cm"
+  },
+  "back": {
+    "height": 0.42,
+    "tilt_deg": 8,
+    "slats": 3
+  },
+  "legs": {
+    "section": 0.035,
+    "splay_deg": 2
+  },
+  "materials": {
+    "frame": "oak",
+    "seat": "oak"
+  },
+  "table": {
+    "underside": 0.70,
+    "knee_room": 0.05,
+    "source": "the underside of a dining table's edge, about 70 cm from the floor"
+  }
+}

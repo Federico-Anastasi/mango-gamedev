@@ -1,0 +1,13 @@
+{
+  "name": "mango-gamedev",
+  "displayName": "Mango Gamedev",
+  "version": "0.1.0",
+  "description": "A method for making games with Claude Code and a human director: gameplay before detail, every thing of the world designed once as data with tests, shapes chosen in 2D before 3D, models built by script, and checks before anything is merged or shown. Guides for the web (Babylon.js with Rust rules) and for Unreal Engine.",
+  "author": {
+    "name": "Federico Anastasi",
+    "url": "https://github.com/Federico-Anastasi"
+  },
+  "repository": "https://github.com/Federico-Anastasi/mango-gamedev",
+  "license": "MIT",
+  "keywords": ["gamedev", "game-design", "blender", "babylonjs", "unreal-engine", "procedural", "workflow"]
+}

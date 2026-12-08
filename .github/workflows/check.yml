@@ -1,0 +1,36 @@
+name: check
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: The plugin's own references and skill sizes
+        run: node scripts/check.mjs
+      - name: The template design holds together
+        working-directory: templates
+        run: python -m unittest discover -s design -t .
+      - name: The session-start hook speaks only in a game that uses the method
+        run: |
+          empty=$(mktemp -d); other=$(mktemp -d); game=$(mktemp -d)
+          echo "# Decisions of another project" > "$other/DECISIONS.md"
+          cp templates/DECISIONS.md "$game/DECISIONS.md"
+          test -z "$(CLAUDE_PROJECT_DIR=$empty node hooks/session-start.mjs)"
+          test -z "$(CLAUDE_PROJECT_DIR=$other node hooks/session-start.mjs)"
+          CLAUDE_PROJECT_DIR=$game node hooks/session-start.mjs | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const j=JSON.parse(s).hookSpecificOutput;if(j.hookEventName!=='SessionStart'||!j.additionalContext.includes('Gameplay first'))process.exit(1)})"
+      - name: The web skeleton's design holds together
+        working-directory: skills/web/skeleton
+        run: python -m unittest discover -s design -t .
+      - name: The web skeleton's rules
+        working-directory: skills/web/skeleton/rules
+        run: cargo test
